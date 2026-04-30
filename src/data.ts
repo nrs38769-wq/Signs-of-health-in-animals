@@ -69,7 +69,10 @@ export const animalData: AnimalHealthData[] = [
     examinationMethods: [
       'Respiration: Count breaths per minute by watching the horse’s flank.',
       'Pulse: Palpate the external maxillary artery by pressing two fingers on the large artery under the horse’s cheekbone.',
-      'Temperature: Evaluate through the rectum using a standard clinical thermometer.'
+      'Temperature: Evaluate through the rectum using a standard clinical thermometer.',
+      'Gastrointestinal: Auscultate the four quadrants of the abdomen for borborygmi to assess gut motility.',
+      'Hydration: Perform a skin tent test on the neck or chest and assess capillary refill time (CRT) in the gums.',
+      'Locomotion: Evaluate the horse at a walk and trot in a straight line and on a circle to identify lameness or neurological deficits.'
     ]
   },
   {
@@ -138,7 +141,10 @@ export const animalData: AnimalHealthData[] = [
     examinationMethods: [
       'Respiration: Count the number of breaths per minute by observing the cow’s flanks.',
       'Pulse: Assessed via the coccygeal artery by lightly pressing two fingers on the ventral aspect of the tail.',
-      'Temperature: Measured through the rectum utilizing a standard thermometer.'
+      'Temperature: Measured through the rectum utilizing a standard thermometer.',
+      'Digestive: Auscultate the rumen on the left paralumbar fossa; normal rate is 1-2 primary contractions per minute.',
+      'Pain Assessment: Perform the "grunt test" or pinch the withers to identify traumatic reticuloperitonitis (hardware disease).',
+      'Udder Examination: Strip each quarter, observe milk consistency, and palpate the udder for heat, swelling, or induration.'
     ]
   },
   {
@@ -270,7 +276,10 @@ export const animalData: AnimalHealthData[] = [
     examinationMethods: [
       'Respiration: Count breaths by observing the camel’s flank movements.',
       'Pulse: Palpate the external posterior tibial artery.',
-      'Temperature: Measured via the rectum.'
+      'Temperature: Measured via the rectum.',
+      'Dermatological: Check the skin, especially in friction areas, for manifestations of sarcoptic mange or tick infestations.',
+      'Hoof/Pad Assessment: Inspect the thick elastic foot pads for foreign bodies, deep infected fissures, or fistulas.',
+      'Nutrition & Hydration: Evaluate the firmness and size of the adipose hump; use skin turgor noting that their adaptation delays classical dehydration signs.'
     ]
   },
   {
